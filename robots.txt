@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://airs4mc.github.io/sitemap.xml
