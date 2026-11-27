@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
   <meta charset="utf-8">
@@ -13,7 +13,7 @@
   <link rel="stylesheet" href="assets/css/main.css">
   <link rel="canonical" href="schedule.html">
   <link rel="stylesheet" href="https://unpkg.com/purecss@1.0.1/build/base-min.css">
-  
+
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -23,7 +23,7 @@
       padding: 0;
     }
     .wrapper {
-      max-width: 900px;
+      max-width: 960px;
       margin: 0 auto;
       padding: 0 20px;
     }
@@ -82,6 +82,7 @@
       color: #666;
       font-weight: 400;
       margin-top: 0;
+      line-height: 1.5;
     }
     .week-section {
       margin-bottom: 45px;
@@ -97,7 +98,13 @@
       border-bottom: 2px solid #1e3c72;
       padding-bottom: 8px;
       margin-top: 0;
-      margin-bottom: 20px;
+      margin-bottom: 12px;
+    }
+    .week-subtitle {
+      color: #64748b;
+      font-size: 14px;
+      margin-top: 0;
+      margin-bottom: 15px;
     }
     .schedule-table {
       width: 100%;
@@ -105,209 +112,12 @@
       margin-top: 15px;
     }
     .schedule-table th, .schedule-table td {
-      padding: 14px 16px;
+      padding: 16px;
       text-align: left;
+      vertical-align: top;
       border-bottom: 1px solid #eef2f5;
     }
     .schedule-table th {
       background-color: #f8fafc;
       color: #475569;
-      font-weight: 600;
-      font-size: 14px;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-    .schedule-table tr:last-child td {
-      border-bottom: none;
-    }
-    .schedule-table tr:hover {
-      background-color: #f8fafc;
-    }
-    .day-badge {
-      display: inline-block;
-      background-color: #2a5298;
-      color: white;
-      padding: 4px 10px;
-      border-radius: 4px;
-      font-weight: 600;
-      font-size: 13px;
-      white-space: nowrap;
-    }
-    .day-badge.field-trip {
-      background-color: #27ae60;
-    }
-    .topic-title {
-      font-weight: 600;
-      color: #1e293b;
-      font-size: 15px;
-    }
-    .topic-desc {
-      font-size: 13px;
-      color: #64748b;
-      margin-top: 4px;
-    }
-    footer {
-      border-top: 1px solid #e8e8e8;
-      padding: 30px 0;
-      margin-top: 50px;
-      font-size: 14px;
-      color: #777;
-      text-align: center;
-      background-color: #fafafa;
-    }
-    footer a {
-      color: #555;
-    }
-  </style>
-</head>
-
-<body>
-
-  <header class="site-header">
-    <div class="wrapper">
-      <a href="index.html" class="site-title">AIRS4MC</a>
-      <nav class="site-nav">
-        <a class="page-link" href="index.html">AIRS4MC 2027</a>
-        <a class="page-link" href="https://admissions.iirs.gov.in" target="_blank">Registration</a>
-        <a class="page-link" href="schedule.html">Program</a>
-        <a class="page-link" href="#editions">Previous Editions</a>
-      </nav>
-      <div style="clear: both;"></div>
-    </div>
-  </header>
-
-  <div class="header-background">
-    <h2>Program / Schedule</h2>
-  </div>
-
-  <div class="page-content">
-    <div class="wrapper">
-      <div class="post">
-
-        <header class="post-header">
-          <h1 class="post-title">Detailed Course Schedule</h1>
-          <h3 class="post-description">Indian / French Winter School on Artificial Intelligence and Remote Sensing for Mountain Cryosphere<br><strong>11–22 January 2027</strong> | Indian Institute of Remote Sensing (IIRS), ISRO, Dehradun, India</h3>
-        </header>
-
-        <article class="post-content">
-          <p>The winter school is structured across two intensive weeks, combining remote sensing fundamentals for mountain hazards with advanced machine learning and AI applications for Earth Observation.</p>
-
-          <!-- Week 1 -->
-          <div class="week-section">
-            <h3 class="week-title">WEEK 1: Mountain Hazard & Cryosphere Remote Sensing</h3>
-            <p style="color: #64748b; font-size: 14px; margin-bottom: 15px;">Focuses on sensor modalities, Earth observation data acquisition, and physical retrieval techniques for cryospheric dynamics.</p>
-
-            <table class="schedule-table">
-              <thead>
-                <tr>
-                  <th style="width: 15%;">Day</th>
-                  <th style="width: 85%;">Topic & Technical Focus</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td><span class="day-badge">DAY 1</span></td>
-                  <td>
-                    <div class="topic-title">Multispectral / Hyperspectral Imagery for snow, glacier & high-altitude lake monitoring - Dr. A. V. Kulkarni (IISc Bangalore)</div>
-                    <div class="topic-desc">Applications for snow characterization, glacier mapping, and high-altitude lake monitoring.</div>
-                  </td>
-                </tr>
-                <tr>
-                  <td><span class="day-badge">DAY 2</span></td>
-                  <td>
-                    <div class="topic-title">Thermal Imagery for cryosphere & permafrost studies - Dr. Sushil Kuamr (Space Applications Center) </div>
-                    <div class="topic-desc">Thermal remote sensing methodology for cryosphere, permafrost, and surface energy balance studies.</div>
-                  </td>
-                </tr>
-                <tr>
-                  <td><span class="day-badge">DAY 3</span></td>
-                  <td>
-                    <div class="topic-title">SAR / PolSAR Imagery for snow cover, glacier lake & avalanche monitoring - Dr. Avik Bhattacharia (IIT-B) + ??</div>
-                    <div class="topic-desc">High-resolution elevation modeling, topographic mapping, and elevation change detection.</div>
-                  </td>
-                </tr>
-                <tr>
-                  <td><span class="day-badge">DAY 4</span></td>
-                  <td>
-                    <div class="topic-title">SAR / InSAR measurement of glacier & permafrost displacement, snow depth & SWE- Dr. Praveen Thakur, Sakshi and Apoorva</div>
-                    <div class="topic-desc">Polarimetric SAR for snow cover analysis, glacial lake monitoring, and avalanche hazard tracking.</div>
-                  </td>
-                </tr>
-                <tr>
-                  <td><span class="day-badge">DAY 5</span></td>
-                  <td>
-                    <div class="topic-title">Measurement of glacier displacement and elevation - Dr. Emmanuel Trouvé and Dr. Laurane, Dr. Adina and Dr. Amaury  -</div>
-                    <div class="topic-desc">Measurement of glacier velocity and elevation changes.</div>
-                  </td>
-                </tr>
-                <tr>
-                  <td><span class="day-badge field-trip">DAY 6</span></td>
-                  <td>
-                    <div class="topic-title">Fieldwork — Snow & Landslide - Dr. Praveen Thakur</div>
-                    <div class="topic-desc">On-site field measurement techniques and validation protocols in the Himalayan foothill region.</div>
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <!-- Week 2 -->
-          <div class="week-section">
-            <h3 class="week-title">WEEK 2: Advances in AI for Earth Observation</h3>
-            <p style="color: #64748b; font-size: 14px; margin-bottom: 15px;">Focuses on state-of-the-art machine learning algorithms, deep neural networks, physics-informed AI, and multi-modal fusion.</p>
-
-            <table class="schedule-table">
-              <thead>
-                <tr>
-                  <th style="width: 15%;">Day</th>
-                  <th style="width: 85%;">Topic & Technical Focus</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td><span class="day-badge">DAY 1</span></td>
-                  <td>
-                    <div class="topic-title">AI basics</div>
-                    <div class="topic-desc">Automated co-registration, feature matching, and SAR despeckling using deep learning models.</div>
-                  </td>
-                </tr>
-                <tr>
-                  <td><span class="day-badge">DAY 2</span></td>
-                  <td>
-                    <div class="topic-title">Deep learning for land use & land cover classification - Dr. Anil Kumar (IIRS, Dehradun)</div>
-                    <div class="topic-desc">Convolutional Neural Networks (CNNs) and Transformers for land use / land cover (LULC) classification.</div>
-                  </td>
-                </tr>
-                <tr>
-                  <td><span class="day-badge">DAY 3</span></td>
-                  <td>
-                    <div class="topic-title">Database and machine learning for landform motion detection by InSAR - Dr. Antoine Bralet (ICube, Strasbourg)</div>
-                    <div class="topic-desc">Automated detection and time-series extraction of landform motion and slope instability from InSAR.</div>
-                  </td>
-                </tr>
-                <tr>
-                  <td><span class="day-badge">DAY 4</span></td>
-                  <td>
-                    <div class="topic-title">Optimisation and AI models for source separation & multi-modal fusion - Dr. Argheesh Bhanot (LISTIC, USMB)</div>
-                    <div class="topic-desc">Signal unmixing, multi-sensor data fusion (optical + SAR + elevation), and convex optimization.</div>
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-        </article>
-
-      </div>
-    </div>
-  </div>
-
-  <footer>
-    <div class="wrapper">
-      &copy; Copyright 2027 AIRS4MC. 
-    </div>
-  </footer>
-
-</body>
-
-</html>
+      font-weight: 6
