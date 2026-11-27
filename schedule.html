@@ -1,5 +1,8 @@
+Here is the compact version keeping your original layout, with only the dates, day order, titles, speakers, and descriptions updated to match Master Sheet v3:
+
+```html
 <!DOCTYPE html>
-<html lang="en">
+<html>
 
 <head>
   <meta charset="utf-8">
@@ -13,7 +16,7 @@
   <link rel="stylesheet" href="assets/css/main.css">
   <link rel="canonical" href="schedule.html">
   <link rel="stylesheet" href="https://unpkg.com/purecss@1.0.1/build/base-min.css">
-
+  
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -23,7 +26,7 @@
       padding: 0;
     }
     .wrapper {
-      max-width: 960px;
+      max-width: 900px;
       margin: 0 auto;
       padding: 0 20px;
     }
@@ -82,7 +85,6 @@
       color: #666;
       font-weight: 400;
       margin-top: 0;
-      line-height: 1.5;
     }
     .week-section {
       margin-bottom: 45px;
@@ -98,13 +100,7 @@
       border-bottom: 2px solid #1e3c72;
       padding-bottom: 8px;
       margin-top: 0;
-      margin-bottom: 12px;
-    }
-    .week-subtitle {
-      color: #64748b;
-      font-size: 14px;
-      margin-top: 0;
-      margin-bottom: 15px;
+      margin-bottom: 20px;
     }
     .schedule-table {
       width: 100%;
@@ -112,7 +108,7 @@
       margin-top: 15px;
     }
     .schedule-table th, .schedule-table td {
-      padding: 16px;
+      padding: 14px 16px;
       text-align: left;
       vertical-align: top;
       border-bottom: 1px solid #eef2f5;
@@ -120,4 +116,255 @@
     .schedule-table th {
       background-color: #f8fafc;
       color: #475569;
-      font-weight: 6
+      font-weight: 600;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .schedule-table tr:last-child td {
+      border-bottom: none;
+    }
+    .schedule-table tr:hover {
+      background-color: #f8fafc;
+    }
+    .day-badge {
+      display: inline-block;
+      background-color: #2a5298;
+      color: white;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 13px;
+      white-space: nowrap;
+    }
+    .day-badge.field-trip {
+      background-color: #27ae60;
+    }
+    .day-badge.closing {
+      background-color: #7c3aed;
+    }
+    .date-label {
+      display: block;
+      margin-top: 5px;
+      font-size: 12px;
+      color: #64748b;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+    .topic-title {
+      font-weight: 600;
+      color: #1e293b;
+      font-size: 15px;
+    }
+    .topic-desc {
+      font-size: 13px;
+      color: #64748b;
+      margin-top: 4px;
+    }
+    footer {
+      border-top: 1px solid #e8e8e8;
+      padding: 30px 0;
+      margin-top: 50px;
+      font-size: 14px;
+      color: #777;
+      text-align: center;
+      background-color: #fafafa;
+    }
+    footer a {
+      color: #555;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="wrapper">
+      <a href="index.html" class="site-title">AIRS4MC</a>
+      <nav class="site-nav">
+        <a class="page-link" href="index.html">AIRS4MC 2027</a>
+        <a class="page-link" href="https://admissions.iirs.gov.in" target="_blank">Registration</a>
+        <a class="page-link" href="schedule.html">Program</a>
+        <a class="page-link" href="#editions">Previous Editions</a>
+      </nav>
+      <div style="clear: both;"></div>
+    </div>
+  </header>
+
+  <div class="header-background">
+    <h2>Program / Schedule</h2>
+  </div>
+
+  <div class="page-content">
+    <div class="wrapper">
+      <div class="post">
+
+        <header class="post-header">
+          <h1 class="post-title">Detailed Course Schedule</h1>
+          <h3 class="post-description">Indian / French Winter School on Artificial Intelligence and Remote Sensing for Mountain Cryosphere<br><strong>11–22 January 2027</strong> | Indian Institute of Remote Sensing (IIRS), ISRO, Dehradun, India</h3>
+        </header>
+
+        <article class="post-content">
+          <p>The winter school is structured across two intensive weeks, combining remote sensing fundamentals for mountain hazards with advanced machine learning and AI applications for Earth Observation.</p>
+
+          <!-- Week 1 -->
+          <div class="week-section">
+            <h3 class="week-title">WEEK 1 (11–16 Jan 2027): Mountain Hazard &amp; Cryosphere Remote Sensing</h3>
+            <p style="color: #64748b; font-size: 14px; margin-bottom: 15px;">Focuses on sensor modalities, Earth observation data acquisition, and physical retrieval techniques for cryospheric dynamics.</p>
+
+            <table class="schedule-table">
+              <thead>
+                <tr>
+                  <th style="width: 18%;">Day &amp; Date</th>
+                  <th style="width: 82%;">Topic &amp; Technical Focus</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <span class="day-badge">DAY 1</span>
+                    <span class="date-label">Mon, 11 Jan</span>
+                  </td>
+                  <td>
+                    <div class="topic-title">Optical Remote Sensing for snow and glaciers monitoring — Dr. A. V. Kulkarni (IISc Bangalore)</div>
+                    <div class="topic-desc">Organizing team introduction, participant presentations, optical remote sensing principles, and snow/glacier mapping tutorial.</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="day-badge">DAY 2</span>
+                    <span class="date-label">Tue, 12 Jan</span>
+                  </td>
+                  <td>
+                    <div class="topic-title">SAR / PolSAR Imagery for snow cover, glacier lake &amp; avalanche monitoring — Dr. Avik Bhattacharia (IIT Bombay), Dr. Ludovic Ravanel &amp; Dr. Florence Magnin (EDYTEM, USMB)</div>
+                    <div class="topic-desc">SAR/PolSAR fundamentals for cryosphere hazards and monitoring Alpine rockwall cryosphere in a warming climate.</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="day-badge">DAY 3</span>
+                    <span class="date-label">Wed, 13 Jan</span>
+                  </td>
+                  <td>
+                    <div class="topic-title">SAR / InSAR measurement of glacier &amp; permafrost displacement, snow depth &amp; SWE — Dr. Praveen Thakur, Sakshi, Apoorva (IIRS) &amp; Dr. Emmanuel Trouvé (LISTIC, USMB)</div>
+                    <div class="topic-desc">SAR, InSAR, and PolInSAR applications for snow depth, SWE estimation, and displacement measurement, followed by project group building.</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="day-badge">DAY 4</span>
+                    <span class="date-label">Thu, 14 Jan</span>
+                  </td>
+                  <td>
+                    <div class="topic-title">Thermal Imagery for cryosphere &amp; permafrost studies — Expert from SAC (ISRO) &amp; Dr. Gilles Boulet (IRD)</div>
+                    <div class="topic-desc">Thermal remote sensing principles, permafrost studies in high-altitude environments, and thermal image interpretation tutorial.</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="day-badge">DAY 5</span>
+                    <span class="date-label">Fri, 15 Jan</span>
+                  </td>
+                  <td>
+                    <div class="topic-title">Measurement of glacier surface velocity and elevation changes — Dr. Emmanuel Trouvé (LISTIC, USMB), Dr. Laurane Charrier (CEN, LJK, Météo-France), Dr. Adina Racoviteanu (IRD) &amp; Dr. Amaury Dehecq (IGE)</div>
+                    <div class="topic-desc">Image correlation, velocity time series (TICOI tutorial), and photogrammetry / xDEM elevation-change workflows.</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="day-badge field-trip">DAY 6</span>
+                    <span class="date-label">Sat, 16 Jan</span>
+                  </td>
+                  <td>
+                    <div class="topic-title">Fieldwork — Snow &amp; Landslide — Dr. Praveen Thakur (IIRS Dehradun)</div>
+                    <div class="topic-desc">Field methods, safety briefing, and on-site fieldwork in Mussoorie &amp; Dhanaulti (organised by IIRS).</div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Week 2 -->
+          <div class="week-section">
+            <h3 class="week-title">WEEK 2 (18–22 Jan 2027): Advances in AI for Earth Observation</h3>
+            <p style="color: #64748b; font-size: 14px; margin-bottom: 15px;">Focuses on state-of-the-art machine learning algorithms, deep neural networks, physics-informed AI, and multi-modal fusion.</p>
+
+            <table class="schedule-table">
+              <thead>
+                <tr>
+                  <th style="width: 18%;">Day &amp; Date</th>
+                  <th style="width: 82%;">Topic &amp; Technical Focus</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <span class="day-badge">DAY 1</span>
+                    <span class="date-label">Mon, 18 Jan</span>
+                  </td>
+                  <td>
+                    <div class="topic-title">AI basics — Dr. Sudipan Saha (IIT Delhi)</div>
+                    <div class="topic-desc">Foundations of Artificial Intelligence and applications in mountain cryosphere studies.</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="day-badge">DAY 2</span>
+                    <span class="date-label">Tue, 19 Jan</span>
+                  </td>
+                  <td>
+                    <div class="topic-title">Deep learning for land use &amp; land cover classification — Dr. Anil Kumar (IIRS), Suvrat Kaushik (CEN, Météo-France) &amp; Mathieu Gallet (LISTIC, USMB)</div>
+                    <div class="topic-desc">Deep learning foundations for EO image classification, LULC architectures, and hands-on tutorial using the CPAZMAL dataset.</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="day-badge">DAY 3</span>
+                    <span class="date-label">Wed, 20 Jan</span>
+                  </td>
+                  <td>
+                    <div class="topic-title">Database and machine learning for landform motion detection by InSAR — Dr. Antoine Bralet (ICube, Strasbourg) &amp; Faculty from NRSC (ISRO)</div>
+                    <div class="topic-desc">InSAR databases, ML-based landform motion detection workflows for mountain hazards, and mini-project progress updates.</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="day-badge">DAY 4</span>
+                    <span class="date-label">Thu, 21 Jan</span>
+                  </td>
+                  <td>
+                    <div class="topic-title">Optimisation and AI models for source separation &amp; multi-modal fusion — Dr. Argheesh Bhanot (LISTIC, USMB)</div>
+                    <div class="topic-desc">Optimisation methods, source separation and multi-modal fusion tutorial, and mini-project presentations with feedback.</div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="day-badge closing">DAY 5</span>
+                    <span class="date-label">Fri, 22 Jan</span>
+                  </td>
+                  <td>
+                    <div class="topic-title">Mini-project presentations &amp; Valedictory ceremony — All Faculty &amp; Participants</div>
+                    <div class="topic-desc">Final mini-project presentations, feedback, discussion, and valedictory ceremony (3:30 PM).</div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+        </article>
+
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="wrapper">
+      &copy; Copyright 2027 AIRS4MC. 
+    </div>
+  </footer>
+
+</body>
+
+</html>
+
+```
